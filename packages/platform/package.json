@@ -1,0 +1,21 @@
+{
+  "name": "@monorepo/platform",
+  "private": true,
+  "type": "module",
+  "main": "./index.ts",
+  "exports": {
+    ".": "./index.ts",
+    "./db": "./db/index.ts",
+    "./events": "./events/mqemitter.ts",
+    "./jobs": "./jobs/pg-boss.ts"
+  },
+  "dependencies": {
+    "kysely": "^0.27.5",
+    "pg": "^8.13.1",
+    "mqemitter": "^7.1.0",
+    "pg-boss": "^10.1.6"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.11.11"
+  }
+}

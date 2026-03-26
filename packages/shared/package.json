@@ -1,0 +1,6 @@
+{
+  "name": "@monorepo/shared",
+  "private": true,
+  "type": "module",
+  "main": "index.ts"
+}

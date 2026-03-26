@@ -1,0 +1,6 @@
+{
+  "name": "@monorepo/contracts",
+  "private": true,
+  "type": "module",
+  "main": "openapi.json"
+}

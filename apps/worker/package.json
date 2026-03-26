@@ -1,0 +1,19 @@
+{
+  "name": "@monorepo/worker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@monorepo/modules-users": "workspace:*",
+    "@monorepo/modules-auth": "workspace:*",
+    "@monorepo/platform": "workspace:*"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2"
+  }
+}

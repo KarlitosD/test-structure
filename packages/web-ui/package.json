@@ -1,0 +1,11 @@
+{
+  "name": "@monorepo/web-ui",
+  "private": true,
+  "type": "module",
+  "main": "index.ts",
+  "dependencies": {
+    "@monorepo/sdk": "workspace:*",
+    "@monorepo/contracts": "workspace:*",
+    "@monorepo/shared": "workspace:*"
+  }
+}

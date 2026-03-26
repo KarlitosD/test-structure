@@ -1,0 +1,16 @@
+{
+  "name": "@monorepo/modules-users",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.41",
+    "@monorepo/platform": "workspace:*",
+    "@monorepo/contracts": "workspace:*",
+    "@monorepo/shared": "workspace:*",
+    "fastify": "^5.6.1"
+  }
+}

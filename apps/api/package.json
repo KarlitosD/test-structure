@@ -1,0 +1,29 @@
+{
+  "name": "@monorepo/api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "node dist/server.js",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@monorepo/modules-users": "workspace:*",
+    "@monorepo/modules-auth": "workspace:*",
+    "@monorepo/modules-billing": "workspace:*",
+    "@monorepo/platform": "workspace:*",
+    "@monorepo/contracts": "workspace:*",
+    "fastify": "^5.2.1",
+    "@fastify/type-provider-typebox": "^5.1.0",
+    "@fastify/swagger": "^9.4.2",
+    "@scalar/fastify-api-reference": "^1.25.116",
+    "@sinclair/typebox": "^0.34.33",
+    "tsx": "^4.19.2"
+  },
+  "devDependencies": {
+    "@monorepo/modules-users": "workspace:*",
+    "@monorepo/modules-auth": "workspace:*",
+    "@monorepo/modules-billing": "workspace:*"
+  }
+}
